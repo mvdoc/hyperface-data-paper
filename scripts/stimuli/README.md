@@ -59,12 +59,13 @@ Client gating changes over time, so keep `yt-dlp` itself up to date as well.
 
 ## Coverage
 
-Source videos are removed from YouTube over time. As of July 2026, 58 of the 177 source
-videos (195 clips) are no longer downloadable (48 made private, 10 deleted, terminated,
-or blocked), so a regeneration today yields:
+Source videos are removed from YouTube over time. As of 18 December 2026, 58 of the 177
+source videos are no longer downloadable (48 made private, 10 deleted, terminated, or
+blocked). Those 58 videos account for 195 clips. A regeneration today therefore yields:
 
 - 486 / 707 clips reproducible (366 frame-for-frame, 120 from a re-encoded source)
-- 221 / 707 missing (source deleted, no source recorded, or source altered)
+- 221 / 707 missing: 195 whose source video is gone, 22 with no source recorded, and 4
+  whose only surviving upload is a different capture (`unverified`, below)
 
 The `youtube_available` column marks which clips are still downloadable, and
 `report_missing_per_run.py` gives the per-run breakdown (22–42 % missing per run).
@@ -82,9 +83,9 @@ original stored clip with two metrics:
 
 The counts below reflect every reproduction the authors confirmed against their original
 stored clips (674 as `parity` or `close`), independent of whether the source is still
-online. Since verification, 188 of those source videos have been removed from YouTube, so
-a download today reproduces only the 486 clips reported above; the other 188 remain
-verified but no longer obtainable.
+online. Since verification, the source videos of 188 of those clips have been removed
+from YouTube, so a download today reproduces only the 486 clips reported above; the other
+188 remain verified but no longer obtainable.
 
 | `verified` | count | meaning |
 |------------|------:|---------|
